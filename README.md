@@ -38,4 +38,4 @@ Product Performance
 Sales Trends
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 
-For more details, refer to 02_docs/requirements.md.
+
